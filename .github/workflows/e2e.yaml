@@ -12,8 +12,9 @@ name: End to End Testing
 # Trust model: PR code reaches the e2e robot's Upbound credentials (never the
 # deploy robot's) only after review, in the merge queue: they are secrets of the
 # environment e2e (not repository secrets), which only gh-readonly-queue/main/*
-# may use. A PR's workflow changes run in the queue too, so .github/ needs
-# code-owner review: a CODEOWNERS entry for .github/ plus a ruleset requiring it.
+# may use. A PR's workflow and e2e harness changes run in the queue too, so
+# .github/ and e2e/ need a code owner's review (the synced .github/CODEOWNERS plus
+# the branch protection rule requiring code-owner reviews).
 # The GITHUB_TOKEN is read-only and not left in the checkout.
 #
 # Repos without an e2e/ harness yet pass this check trivially, so the workflow can
