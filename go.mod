@@ -2,7 +2,7 @@ module github.com/crossplane/function-external-name-backup-restore
 
 go 1.26.0
 
-toolchain go1.26.12
+toolchain go1.27.5
 
 require (
 	github.com/alecthomas/kong v1.17.0
